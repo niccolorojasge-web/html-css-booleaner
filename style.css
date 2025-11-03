@@ -1,0 +1,18 @@
+header {
+    background-color: blue;
+    background-image: url(pattern.png);
+    background-size: 20%;
+}
+
+.boolean-logo{
+    width: 200px;
+}
+.testo-blu{color: aqua;}
+.yellow{background-color: gold;
+}
+.tabella-intestazione{color: antiquewhite
+;
+background-color: blue;}
+.contenuto-tabella-azzurro{color: black
+;
+background-color: aqua;}
